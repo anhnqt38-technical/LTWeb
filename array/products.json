@@ -1,0 +1,26 @@
+[
+    {
+        "id": "1",
+        "name": "Áo dài truyền thống",
+        "price": "150000",
+        "img": "https:\/\/encrypted-tbn0.gstatic.com\/images?q=tbn:ANd9GcTqqZTIv50gimQFF63OnrgoI3PjFJ-7CLmkhiOjM8Oi0Q&s=10'"
+    },
+    {
+        "id": "2",
+        "name": "Áo dài cách tân",
+        "price": "200000",
+        "img": "https:\/\/encrypted-tbn0.gstatic.com\/images?q=tbn:ANd9GcSv57SuAoAwGA8tO-8qe-oQknTyvcH7Qh2NJWT9O9EdoQ&s=10'"
+    },
+    {
+        "id": "3",
+        "name": "Áo dài cưới",
+        "price": "170000",
+        "img": "https:\/\/encrypted-tbn0.gstatic.com\/images?q=tbn:ANd9GcS0G-IlcPtu2IzWgKawfnkYWoPgYW1cbnhIeSoC5Ln3VQ&s=10'"
+    },
+    {
+        "id": "4",
+        "name": "Áo dài dạ hộ",
+        "price": "320000",
+        "img": "https:\/\/encrypted-tbn0.gstatic.com\/images?q=tbn:ANd9GcT0x3BTBguqhlsN6nWEKg_iz83SiO1vxqKP_q_LFBp2Rg&s=10'"
+    }
+]
